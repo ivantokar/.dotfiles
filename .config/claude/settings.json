@@ -1,5 +1,4 @@
 {
-  "model": "sonnet",
   "attribution": {
     "commit": "",
     "pr": ""
@@ -61,7 +60,8 @@
     "therealme-vapor-ddd@therealme-ai-skills": true,
     "therealme-web-feature-architecture@therealme-ai-skills": true,
     "therealme-web-ops@therealme-ai-skills": true,
-    "tmux-agent-sidebar@hiroppy": true
+    "tmux-agent-sidebar@hiroppy": true,
+    "neon-postgres@neon": true
   },
   "extraKnownMarketplaces": {
     "therealme-ai-skills": {
@@ -80,7 +80,8 @@
   "effortLevel": "medium",
   "tui": "fullscreen",
   "editorMode": "vim",
-  "autoCompactEnabled": false,
+  "autoCompactEnabled": true,
   "agentPushNotifEnabled": true,
-  "skipAutoPermissionPrompt": true
+  "skipAutoPermissionPrompt": true,
+  "model": "sonnet"
 }
