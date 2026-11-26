@@ -43,7 +43,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash /Users/ivantokar/.claude/statusline-command.sh"
+    "command": "bash ~/.claude/statusline-command.sh"
   },
   "enabledPlugins": {
     "therealme-agent-evals@therealme-ai-skills": true,
@@ -67,13 +67,13 @@
     "therealme-ai-skills": {
       "source": {
         "source": "directory",
-        "path": "/Users/ivantokar/Work/therealme/therealme-ai-skills"
+        "path": "~/Work/therealme/therealme-ai-skills"
       }
     },
     "hiroppy": {
       "source": {
         "source": "directory",
-        "path": "/Users/ivantokar/.config/tmux/plugins/tmux-agent-sidebar"
+        "path": "~/.config/tmux/plugins/tmux-agent-sidebar"
       }
     }
   },
