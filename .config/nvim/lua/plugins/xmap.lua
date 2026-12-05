@@ -1,5 +1,6 @@
 return {
 	"ivantokar/xmap.nvim",
+	tag = "v0.9.0",
 	dependencies = {
 		"nvim-treesitter/nvim-treesitter", -- Optional but recommended
 	},

@@ -52,5 +52,5 @@
   "vscode-js-debug": { "branch": "main", "commit": "b1c00772e46d4ed6e73442944fb5f66b533431d2" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "xcodebuild.nvim": { "branch": "main", "commit": "45cd4a8daabcc1c4716388fadc036e06732756bd" },
-  "xmap.nvim": { "branch": "main", "commit": "de516cbaf121b7042117a0c7352bee43f1c92470" }
+  "xmap.nvim": { "branch": "main", "commit": "cb87b596eb0da6b2229ef3055426479c2efc14c9" }
 }
