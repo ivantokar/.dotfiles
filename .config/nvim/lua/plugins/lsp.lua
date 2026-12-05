@@ -291,6 +291,8 @@ return {
 			vim.lsp.enable("tailwindcss")
 			vim.lsp.enable("astro")
 			vim.lsp.enable("sqls")
+			-- Rust: rust-analyzer comes from rustup (PATH), not Mason
+			vim.lsp.enable("rust_analyzer")
 
 			-- LspAttach autocmd for buffer-local keymaps and settings
 			vim.api.nvim_create_autocmd("LspAttach", {
